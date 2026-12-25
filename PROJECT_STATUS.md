@@ -46,6 +46,9 @@ Phase 7 — SEO, performance and final polish
 - Visible keyboard focus states retained and improved at shared stylesheet level
 - Internal navigation targets verified against existing section IDs
 - Canonical URL omitted because no actual production URL was confirmed
+- Mobile overflow audit and fixes completed: replaced the fixed horizontal bottom navigation with a compact responsive menu
+- Removed global overflow masking; mobile layout checks found no document-level horizontal overflow in the tested 320-768px range
+- Tablet hero changed to a single-column layout and portrait constrained within the available width
 - Mobile overflow remediation completed across global, navigation, hero, projects, contact/footer and Phase 5 styles
 - Viewport meta tag verified as `width=device-width, initial-scale=1.0`
 - Browser viewport checks at 320px, 375px, 390px and 430px reported no horizontal page overflow
