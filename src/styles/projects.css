@@ -264,10 +264,26 @@
   }
 
   .project-content h3 {
-    font-size: 38px;
+    font-size: clamp(32px, 10vw, 38px);
+    overflow-wrap: anywhere;
   }
 
   .project-features {
     columns: 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .project-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .project-actions a {
+    justify-content: center;
+  }
+
+  .project-lightbox {
+    padding: 54px 12px 12px;
   }
 }

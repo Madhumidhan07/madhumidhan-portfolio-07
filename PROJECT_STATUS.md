@@ -46,6 +46,10 @@ Phase 7 — SEO, performance and final polish
 - Visible keyboard focus states retained and improved at shared stylesheet level
 - Internal navigation targets verified against existing section IDs
 - Canonical URL omitted because no actual production URL was confirmed
+- Mobile overflow remediation completed across global, navigation, hero, projects, contact/footer and Phase 5 styles
+- Viewport meta tag verified as `width=device-width, initial-scale=1.0`
+- Browser viewport checks at 320px, 375px, 390px and 430px reported no horizontal page overflow
+- Mobile navigation remains a fixed, horizontally scrollable bottom bar to preserve all existing links
 
 ## In progress
 
@@ -79,6 +83,8 @@ Verification:
 - Contact form uses a mailto draft workflow and explicitly does not claim or simulate message delivery
 - Resume download remains pending; no resume asset or requested resume implementation was added
 - Phase 7 title, description, SEO/social metadata and favicon verified in source
+- Mobile responsiveness pass completed at 320px, 375px, 390px and 430px in the available browser automation; deployed-device verification should still be repeated
+- `index.html` viewport meta tag is correct and was not changed
 - Canonical URL intentionally omitted pending confirmed production URL
 - Manual tablet/mobile viewport and browser console/theme checks remain required
 - External LinkedIn/GitHub/email and internal navigation require final manual confirmation

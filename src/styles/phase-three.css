@@ -300,7 +300,7 @@
 
 @media (max-width: 760px) {
   .portfolio-section {
-    padding: 82px 20px;
+    padding: 82px 16px;
   }
 
   .section-heading {
@@ -308,7 +308,8 @@
   }
 
   .section-heading h2 {
-    font-size: 43px;
+    font-size: clamp(36px, 11vw, 43px);
+    overflow-wrap: anywhere;
   }
 
   .about-layout,
@@ -360,5 +361,23 @@
   .about-details div {
     grid-template-columns: 1fr;
     gap: 6px;
+  }
+
+  .education-entry {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .education-timeline::before {
+    left: 15px;
+  }
+
+  .timeline-marker {
+    width: 32px;
+    height: 32px;
+  }
+
+  .education-content h3 {
+    overflow-wrap: anywhere;
   }
 }

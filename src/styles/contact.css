@@ -225,8 +225,13 @@
 }
 
 @media (max-width: 700px) {
+  .contact-layout {
+    gap: 38px;
+  }
+
   .contact-form {
     grid-template-columns: 1fr;
+    padding: 24px 18px;
   }
 
   .form-row,
@@ -236,11 +241,38 @@
   }
 
   .footer-inner {
-    width: min(100% - 40px, 1180px);
+    width: calc(100% - 32px);
+    min-height: 82px;
     grid-template-columns: 1fr auto;
+    gap: 12px;
   }
 
   .footer-inner p:nth-child(2) {
     display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .contact-link {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .contact-link strong {
+    font-size: 14px;
+  }
+
+  .contact-submit {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    align-content: center;
+  }
+
+  .footer-inner p:last-child {
+    justify-self: start;
   }
 }

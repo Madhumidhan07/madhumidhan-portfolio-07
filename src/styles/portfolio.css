@@ -43,7 +43,8 @@ a {
 
 .portfolio-app {
   min-height: 100svh;
-  overflow: hidden;
+  width: 100%;
+  overflow-x: clip;
 }
 
 .site-header {
@@ -289,7 +290,9 @@ a {
 
 @media (max-width: 760px) {
   .navbar {
+    width: calc(100% - 32px);
     height: 68px;
+    grid-template-columns: minmax(0, 1fr) auto;
   }
 
   .nav-actions {
@@ -302,7 +305,7 @@ a {
 
   .hero-section {
     align-items: flex-start;
-    padding: 108px 20px 96px;
+    padding: 108px 16px 96px;
   }
 
   .hero-grid {
@@ -311,7 +314,8 @@ a {
   }
 
   .hero-copy h1 {
-    font-size: clamp(48px, 16vw, 68px);
+    font-size: clamp(44px, 14vw, 58px);
+    overflow-wrap: anywhere;
   }
 
   .subtitle {
@@ -324,16 +328,46 @@ a {
 
   .portrait-column {
     max-width: 390px;
-    justify-self: start;
+    justify-self: center;
   }
 
   .nav-links {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    height: 52px;
+    padding: 0 8px;
     justify-content: flex-start;
     font-size: 12px;
+    scrollbar-width: thin;
   }
 
   .nav-links a {
     flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(42px, 14vw, 50px);
+  }
+
+  .subtitle {
+    font-size: 24px;
+  }
+
+  .portrait-column {
+    max-width: 100%;
+  }
+
+  .portrait-caption {
+    flex-wrap: wrap;
   }
 }
 
